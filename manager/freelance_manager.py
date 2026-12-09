@@ -1,5 +1,5 @@
 from models.client import Client
-from models.projects import Project
+from models.project import Project
 from storage.file_manager import FileManager
 
 
